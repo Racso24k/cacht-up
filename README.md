@@ -1,4 +1,25 @@
-# CatchUp
+# CatchUp (Catch-up)
+
+## Overview
+This project is a web application built with Angular that allows users to manage and track their tasks efficiently. It provides features such as task creation, editing, deletion, and categorization.
+
+## Features
+- Fetch News Sources.
+- Fetch News Articles for the selected News Source.
+- View Articles in a list.
+- It shows for each article information like title, description, source, published date, and company logo.
+- It alllows users to filter articles by source and search for specific keywords.
+
+## Technologies Used
+- Angular framework
+- TypeScript language
+- Angular Material for UI components library}
+- Angular HTTP Client
+- Angular Signals.
+- Angular reactive state management.
+- NGX-Translate for library
+- NewsAPI.org service client.
+- Clearbit API for company logos.
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.1.
 
